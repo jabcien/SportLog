@@ -1,0 +1,34 @@
+/* ===================================
+   Responsive tweaks
+   =================================== */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Soporte para tabla si existe en futuras páginas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: var(--radio-xl);
+  box-shadow: var(--sombra-sm);
+  background: white;
+}
+
+thead { background: linear-gradient(135deg, var(--azul-oscuro), var(--azul-medio)); color: white; }
+th, td { padding: 0.9rem 0.8rem; border-bottom: 1px solid rgba(17,24,39,.08); text-align: left; }
+
+/* Utilidades usadas por JS */
+.show { display: block; }
+
+/* Ajustes existentes: clases de textos en otras páginas */
+.text-azul-oscuro { color: var(--azul-oscuro); }
+.text-azul-medio { color: var(--azul-medio); }
+.text-amarillo { color: var(--amarillo); }
+.text-gris-oscuro { color: var(--gris-oscuro); }
+.bg-azul-oscuro { background-color: var(--azul-oscuro); }
+.bg-azul-medio { background-color: var(--azul-medio); }
+.bg-amarillo { background-color: var(--amarillo); }
+.bg-gris-claro { background-color: var(--gris-claro); }
+.bg-blanco { background-color: var(--blanco); }
+

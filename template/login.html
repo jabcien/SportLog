@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Registro Deportivo Escolar</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- NAVEGACIÓN -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-icon">⚽</span>
+                <span class="logo-text">Registro Deportivo</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="../index.html" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+                <li class="nav-item"><a href="galeria.html" class="nav-link">Galería</a></li>
+                <li class="nav-item"><a href="login.html" class="nav-link active">Iniciar Sesión</a></li>
+                <li class="nav-item"><a href="registro.html" class="nav-link btn-registro">Registrarse</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTENEDOR LOGIN -->
+    <section class="auth-container">
+        <div class="auth-wrapper">
+            <div class="auth-card">
+                <div class="auth-header">
+                    <h1>Iniciar Sesión</h1>
+                    <p>Accede a tu cuenta de Registro Deportivo</p>
+                </div>
+
+                <form id="loginForm" class="auth-form">
+                    <!-- Campo Correo -->
+                    <div class="form-group">
+                        <label for="loginEmail">Correo Electrónico</label>
+                        <input 
+                            type="email" 
+                            id="loginEmail" 
+                            name="email" 
+                            placeholder="tu@email.com" 
+                            required
+                        >
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <!-- Campo Contraseña -->
+                    <div class="form-group">
+                        <label for="loginPassword">Contraseña</label>
+                        <div class="password-wrapper">
+                            <input 
+                                type="password" 
+                                id="loginPassword" 
+                                name="password" 
+                                placeholder="Ingresa tu contraseña" 
+                                required
+                            >
+                            <button type="button" class="toggle-password" onclick="togglePasswordLogin()">👁️</button>
+                        </div>
+                        <span class="error-message" id="passwordError"></span>
+                    </div>
+
+                    <!-- Recordarme -->
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="rememberMe" name="rememberMe">
+                        <label for="rememberMe">Recuérdame</label>
+                    </div>
+
+                    <!-- Botón Enviar -->
+                    <button type="submit" class="btn btn-primary btn-block">Iniciar Sesión</button>
+
+                    <!-- Mensaje de Éxito -->
+                    <div id="successMessage" class="success-message" style="display: none;">
+                        ✓ ¡Sesión iniciada correctamente!
+                    </div>
+                </form>
+
+                <!-- Enlaces Adicionales -->
+                <div class="auth-links">
+                    <a href="#" class="forgot-password">¿Olvidaste tu contraseña?</a>
+                    <p>¿No tienes cuenta? <a href="registro.html" class="link-primary">Regístrate aquí</a></p>
+                </div>
+
+                <!-- Opciones Sociales -->
+                <div class="social-login">
+                    <p>O inicia sesión con:</p>
+                    <div class="social-buttons">
+                        <button type="button" class="fa-brands fa-facebook fa-xl"></button>
+                        <button type="button" class="fa-brands fa-google fa-xl"></button>
+                        <button type="button" class="fa-brands fa-twitter fa-xl"></button>  
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lado Derecho - Información -->
+            <div class="auth-info">
+                <div class="info-content">
+                    <h2>Bienvenido de Vuelta</h2>
+                    <p>Accede a tu cuenta para gestionar tus actividades deportivas escolares.</p>
+                    <div class="info-features">
+                        <div class="feature">
+                            <span class="feature-icon">📊</span>
+                            <p>Visualiza tus resultados</p>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">👥</span>
+                            <p>Gestiona tus equipos</p>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🏆</span>
+                            <p>Participa en torneos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Registro Deportivo Escolar</h3>
+                    <p>Tu plataforma confiable para gestionar actividades deportivas escolares.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="login.html">Iniciar Sesión</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li>📧 info@registrodeportivo.com</li>
+                        <li>📞 +57 (1) 234-5678</li>
+                        <li>📍 Bogotá, Colombia</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">▶️</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Registro Deportivo Escolar. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../app/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,313 @@
+/* ==========================================================================
+   SECCIÓN DE FILTROS 
+   ========================================================================== */
+
+.filtros-galeria { 
+  padding: 2rem 0 1rem; /* Más espacio para que respire la sección */
+}
+
+.filtros-buttons {
+  display: flex;
+  gap: 1rem; /* Separación cómoda y táctil */
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.filtro-btn {
+  border: 2px solid rgba(30, 64, 175, 0.15); /* Borde suave pero definido */
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--azul-medio);
+  padding: 0.6rem 1.4rem;
+  border-radius: var(--radio-full);
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
+  transition: all var(--transicion);
+}
+
+.filtro-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--azul-medio);
+  background: rgba(30, 64, 175, 0.04);
+}
+
+.filtro-btn.active {
+  background: var(--azul-medio);
+  border-color: var(--azul-medio);
+  color: white;
+  box-shadow: 0 8px 24px rgba(30, 64, 175, 0.25); /* Sombra refinada */
+}
+
+
+/* ==========================================================================
+   ORGANIZACIÓN EN GRUPOS Y SECCIONES
+   ========================================================================== */
+
+.partidos-grupo {
+  margin-bottom: 3.5rem; /* Espacio generoso entre bloques */
+}
+
+.grupo-titulo {
+  font-size: 1.4rem;
+  color: var(--azul-oscuro);
+  margin-bottom: 1.5rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-left: 4px solid var(--azul-medio); /* Barra azul decorativa */
+  padding-left: 0.75rem;
+}
+
+.titulo-en-vivo {
+  border-left-color: #d97706; /* Barra color ámbar para la sección en vivo */
+}
+
+
+/* ==========================================================================
+   ESTRUCTURA DEL GRID (EVITA QUE EX CEDA LA PÁGINA)
+   ========================================================================== */
+
+.partidos-grid {
+  display: grid;
+  /* El truco maestro: se adapta automáticamente al ancho de pantalla sin desbordar */
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+/* ==========================================================================
+   TARJETA DE PARTIDO (CARD PROTEGIDA)
+   ========================================================================== */
+
+.partido-card { 
+  background: white;
+  border: 1px solid rgba(17, 24, 39, 0.07);
+  border-radius: var(--radio-lg, 16px);
+  padding: 1.25rem; /* Padding optimizado para ganar espacio interno */
+  box-shadow: 0 4px 12px rgba(17, 24, 39, 0.03), 0 1px 3px rgba(17, 24, 39, 0.02);
+  display: flex;
+  flex-direction: column;
+  width: 100%; /* No se sale de su celda */
+  box-sizing: border-box;
+  overflow: hidden; /* Corta fugas visuales */
+  transition: transform var(--transicion), box-shadow var(--transicion), border-color var(--transicion);
+}
+
+.partido-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(30, 64, 175, 0.2);
+  box-shadow: 0 12px 24px rgba(30, 64, 175, 0.08), 0 4px 8px rgba(30, 64, 175, 0.04);
+}
+
+/* Variante estética opcional para la tarjeta que está activa en vivo */
+.card-en-vivo {
+  background: linear-gradient(to bottom right, #ffffff, rgba(245, 158, 11, 0.02));
+  border-color: rgba(245, 158, 11, 0.2);
+}
+
+.partido-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+
+/* ==========================================================================
+   BADGES (ETIQUETAS) Y ANIMACIÓN EN VIVO
+   ========================================================================== */
+
+.deporte-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radio-full);
+  background: rgba(251, 191, 36, 0.08);
+  border: 1px solid rgba(251, 191, 36, 0.25);
+  color: var(--amarillo);
+  font-weight: 800;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.estado-badge {
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radio-full);
+  font-weight: 800;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: 1px solid transparent;
+}
+
+.estado-finalizado {
+  background: rgba(16, 185, 129, 0.08);
+  border-color: rgba(16, 185, 129, 0.25);
+  color: #059669;
+}
+
+.estado-en-vivo {
+  background: rgba(245, 158, 11, 0.08);
+  border-color: rgba(245, 158, 11, 0.25);
+  color: #d97706;
+  position: relative;
+  padding-left: 1.6rem;
+}
+
+/* Indicador de punto parpadeante (Efecto En Directo) */
+.estado-en-vivo::before {
+  content: '';
+  position: absolute;
+  left: 0.65rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 7px;
+  height: 7px;
+  background-color: #d97706;
+  border-radius: 50%;
+  animation: pulso-en-vivo 1.5s infinite;
+}
+
+@keyframes pulso-en-vivo {
+  0% { opacity: 0.3; transform: translateY(-50%) scale(0.9); }
+  50% { opacity: 1; transform: translateY(-50%) scale(1.2); }
+  100% { opacity: 0.3; transform: translateY(-50%) scale(0.9); }
+}
+
+
+/* ==========================================================================
+   ÁREA CENTRAL (EQUIPOS Y MARCADOR ANTI-COLISIONES)
+   ========================================================================== */
+
+.partido-contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem; /* Separación medida para prevenir desbordamientos */
+  width: 100%;
+  padding: 0.25rem 0 1.25rem;
+}
+
+.equipo-local, .equipo-visitante {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  flex: 1;
+  text-align: center;
+  min-width: 0; /* Obliga a Flexbox a permitir el encogimiento del texto */
+}
+
+.equipo-local h4, .equipo-visitante h4 {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--azul-oscuro);
+  line-height: 1.3;
+  width: 100%;
+  
+  /* Control estricto de textos extremadamente largos (Corta a partir de la 2da línea) */
+  word-break: break-word; 
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.escudo {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(30, 64, 175, 0.04);
+  border: 1px solid rgba(30, 64, 175, 0.1);
+  font-size: 1.4rem;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
+  flex-shrink: 0; /* Evita que el escudo se deforme o se aplane */
+  transition: transform 0.2s ease;
+}
+
+/* Microinteracción en los escudos */
+.partido-card:hover .escudo {
+  transform: scale(1.08);
+}
+
+/* EL MARCADOR */
+.marcador {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.7rem;
+  border-radius: var(--radio-md, 12px);
+  background: rgba(30, 64, 175, 0.04);
+  border: 1px solid rgba(30, 64, 175, 0.08);
+  flex-shrink: 0; /* Protege el bloque numérico para que nunca sea aplastado */
+}
+
+.marcador .goles { 
+  font-size: 1.6rem; 
+  font-weight: 800; 
+  color: var(--azul-oscuro); 
+  font-family: monospace; /* Alineación perfecta de cifras */
+}
+
+.marcador .separador { 
+  color: rgba(30, 64, 175, 0.3); 
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+
+/* ==========================================================================
+   FOOTER INTERNO (ESTILO TICKET)
+   ========================================================================== */
+
+.partido-footer {
+  margin-top: auto; /* Empuja el footer siempre al fondo de la tarjeta */
+  padding-top: 0.85rem;
+  border-top: 1px dashed rgba(17, 24, 39, 0.08); /* Estilo cupón deportivo */
+  display: grid;
+  gap: 0.4rem;
+}
+
+.partido-footer p { 
+  margin: 0; 
+  color: var(--gris-oscuro); 
+  font-weight: 500; 
+  font-size: 0.85rem; 
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+
+/* ==========================================================================
+   MEDIA QUERIES DE AJUSTE EXTREMO (MÓVILES MUY PEQUEÑOS)
+   ========================================================================== */
+
+@media (max-width: 360px) {
+  .partido-card {
+    padding: 1rem;
+  }
+  .marcador .goles {
+    font-size: 1.4rem;
+  }
+  .escudo {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+  .grupo-titulo {
+    font-size: 1.2rem;
+  }
+}

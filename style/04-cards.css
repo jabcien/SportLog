@@ -1,0 +1,68 @@
+/* ===================================
+   Cards / Panels
+   =================================== */
+.card,
+.partido-card,
+.stat-card,
+.presentacion-card,
+.tarjeta-info-item,
+.testimonio-card,
+.miembro-card,
+.mvv-card,
+.tech-card,
+.proyecto-card,
+.aprendizaje-item,
+.estadistica-card {
+  border-radius: var(--radio-xl);
+  background: var(--blanco);
+  box-shadow: var(--sombra-md);
+  border: 1px solid rgba(17,24,39,.06);
+  transition: var(--transicion);
+}
+
+.card:hover,
+.partido-card:hover,
+.stat-card:hover,
+.presentacion-card:hover,
+.tarjeta-info-item:hover,
+.testimonio-card:hover,
+.miembro-card:hover,
+.mvv-card:hover,
+.tech-card:hover,
+.proyecto-card:hover,
+.aprendizaje-item:hover,
+.estadistica-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--sombra-lg);
+}
+
+/* ===================================
+   Presentacion / Info Cards
+   =================================== */
+.presentacion-card,
+.tarjeta-info-item,
+.testimonio-card,
+.stat-card,
+.partido-card {
+  padding: 1.2rem;
+}
+
+.card-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(30,64,175,.10);
+  border: 1px solid rgba(30,64,175,.18);
+  font-size: 1.25rem;
+  margin-bottom: 0.9rem;
+}
+
+/* ===================================
+   Estadísticas
+   =================================== */
+.stat-card h3 { color: var(--azul-oscuro); margin-bottom: 0.35rem; }
+.stat-numero { font-size: 2.2rem; font-weight: 900; color: var(--amarillo); }
+

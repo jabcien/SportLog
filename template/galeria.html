@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partidos de Fútbol - Fútbol Escolar</title>
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-icon">⚽</span>
+                <span class="logo-text">Fútbol Escolar</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="../index.html" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+                <li class="nav-item"><a href="galeria.html" class="nav-link active">Partidos</a></li>
+                <li class="nav-item"><a href="login.html" class="nav-link">Iniciar Sesión</a></li>
+                <li class="nav-item"><a href="registro.html" class="nav-link btn-registro">Registrarse</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="banner-secundario">
+        <div class="banner-overlay">
+            <h1>Galería de Partidos</h1>
+            <p>Resultados y seguimiento de fútbol escolar</p>
+        </div>
+    </section>
+
+    <section class="filtros-galeria">
+        <div class="container">
+            <div class="filtros-buttons">
+                <button class="filtro-btn active" data-filtro="todos">Todos</button>
+                <button class="filtro-btn" data-filtro="futbol">Fútbol</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="galeria-partidos">
+        <div class="container">
+            <div class="partidos-grid">
+                <div class="partido-card" data-categoria="futbol">
+                    <div class="partido-header">
+                        <span class="deporte-badge">⚽ Fútbol</span>
+                        <span class="estado-badge estado-finalizado">Finalizado</span>
+                    </div>
+                    <div class="partido-contenido">
+                        <div class="equipo-local">
+                            <div class="escudo">🔵</div>
+                            <h4>COMBO NARIZÓN 901</h4>
+                        </div>
+                        <div class="marcador">
+                            <span class="goles">3</span>
+                            <span class="separador">-</span>
+                            <span class="goles">2</span>
+                        </div>
+                        <div class="equipo-visitante">
+                            <div class="escudo">⚪</div>
+                            <h4>COMPUMUNDO 903</h4>
+                        </div>
+                    </div>
+                    <div class="partido-footer">
+                        <p class="fecha">📅 15 de Marzo, 2026</p>
+                        <p class="lugar">📍 Cancha Principal</p>
+                    </div>
+                </div>
+
+                <div class="partido-card" data-categoria="futbol">
+                    <div class="partido-header">
+                        <span class="deporte-badge">⚽ Fútbol</span>
+                        <span class="estado-badge estado-finalizado">Finalizado</span>
+                    </div>
+                    <div class="partido-contenido">
+                        <div class="equipo-local">
+                            <div class="escudo">🔴</div>
+                            <h4>LOS YAYAS "2"</h4>
+                        </div>
+                        <div class="marcador">
+                            <span class="goles">2</span>
+                            <span class="separador">-</span>
+                            <span class="goles">1</span>
+                        </div>
+                        <div class="equipo-visitante">
+                            <div class="escudo">🟡</div>
+                            <h4>UNK ELITE 11-3</h4>
+                        </div>
+                    </div>
+                    <div class="partido-footer">
+                        <p class="fecha">📅 14 de Marzo, 2026</p>
+                        <p class="lugar">📍 Cancha Secundaria</p>
+                    </div>
+                </div>
+
+                <div class="partido-card" data-categoria="futbol">
+                    <div class="partido-header">
+                        <span class="deporte-badge">⚽ Fútbol</span>
+                        <span class="estado-badge estado-finalizado">Finalizado</span>
+                    </div>
+                    <div class="partido-contenido">
+                        <div class="equipo-local">
+                            <div class="escudo">🟢</div>
+                            <h4>FC ARSENAL 902</h4>
+                        </div>
+                        <div class="marcador">
+                            <span class="goles">4</span>
+                            <span class="separador">-</span>
+                            <span class="goles">0</span>
+                        </div>
+                        <div class="equipo-visitante">
+                            <div class="escudo">🔵</div>
+                            <h4>CASA ANTIGUA</h4>
+                        </div>
+                    </div>
+                    <div class="partido-footer">
+                        <p class="fecha">📅 13 de Marzo, 2026</p>
+                        <p class="lugar">📍 Cancha Principal</p>
+                    </div>
+                </div>
+
+                <div class="partido-card" data-categoria="futbol">
+                    <div class="partido-header">
+                        <span class="deporte-badge">⚽ Fútbol</span>
+                        <span class="estado-badge estado-en-vivo">En Vivo</span>
+                    </div>
+                    <div class="partido-contenido">
+                        <div class="equipo-local">
+                            <div class="escudo">🟣</div>
+                            <h4>MIAMI BEACH 10-3</h4>
+                        </div>
+                        <div class="marcador">
+                            <span class="goles">1</span>
+                            <span class="separador">-</span>
+                            <span class="goles">1</span>
+                        </div>
+                        <div class="equipo-visitante">
+                            <div class="escudo">🟠</div>
+                            <h4>THE KINGS 10-3</h4>
+                        </div>
+                    </div>
+                    <div class="partido-footer">
+                        <p class="fecha">📅 20 de Marzo, 2026</p>
+                        <p class="lugar">📍 Cancha Principal</p>
+                    </div>
+                </div>
+
+                <div class="partido-card" data-categoria="futbol">
+                    <div class="partido-header">
+                        <span class="deporte-badge">⚽ Fútbol</span>
+                        <span class="estado-badge estado-finalizado">Finalizado</span>
+                    </div>
+                    <div class="partido-contenido">
+                        <div class="equipo-local">
+                            <div class="escudo">🟡</div>
+                            <h4>ATLÉTICO SENA 11-2</h4>
+                        </div>
+                        <div class="marcador">
+                            <span class="goles">7</span>
+                            <span class="separador">-</span>
+                            <span class="goles">0</span>
+                        </div>
+                        <div class="equipo-visitante">
+                            <div class="escudo">⚪</div>
+                            <h4>BLUE REY</h4>
+                        </div>
+                    </div>
+                    <div class="partido-footer">
+                        <p class="fecha">📅 12 de Marzo, 2026</p>
+                        <p class="lugar">📍 Cancha Secundaria</p>
+                    </div>
+                </div>
+
+                <div class="partido-card" data-categoria="futbol">
+                    <div class="partido-header">
+                        <span class="deporte-badge">⚽ Fútbol</span>
+                        <span class="estado-badge estado-finalizado">Finalizado</span>
+                    </div>
+                    <div class="partido-contenido">
+                        <div class="equipo-local">
+                            <div class="escudo">🟠</div>
+                            <h4>COMBO NARIZÓN 901</h4>
+                        </div>
+                        <div class="marcador">
+                            <span class="goles">3</span>
+                            <span class="separador">-</span>
+                            <span class="goles">0</span>
+                        </div>
+                        <div class="equipo-visitante">
+                            <div class="escudo">🔴</div>
+                            <h4>THERIANS FA 11-2</h4>
+                        </div>
+                    </div>
+                    <div class="partido-footer">
+                        <p class="fecha">📅 11 de Marzo, 2026</p>
+                        <p class="lugar">📍 Cancha Principal</p>
+                    </div>
+                </div>
+
+                <div class="partido-card" data-categoria="futbol">
+                    <div class="partido-header">
+                        <span class="deporte-badge">⚽ Fútbol</span>
+                        <span class="estado-badge estado-finalizado">Finalizado</span>
+                    </div>
+                    <div class="partido-contenido">
+                        <div class="equipo-local">
+                            <div class="escudo">🔵</div>
+                            <h4>LOS YAYAS "2"</h4>
+                        </div>
+                        <div class="marcador">
+                            <span class="goles">2</span>
+                            <span class="separador">-</span>
+                            <span class="goles">2</span>
+                        </div>
+                        <div class="equipo-visitante">
+                            <div class="escudo">🟢</div>
+                            <h4>COMPUMUNDO 903</h4>
+                        </div>
+                    </div>
+                    <div class="partido-footer">
+                        <p class="fecha">📅 10 de Marzo, 2026</p>
+                        <p class="lugar">📍 Cancha Secundaria</p>
+                    </div>
+                </div>
+
+                <div class="partido-card" data-categoria="futbol">
+                    <div class="partido-header">
+                        <span class="deporte-badge">⚽ Fútbol</span>
+                        <span class="estado-badge estado-finalizado">Finalizado</span>
+                    </div>
+                    <div class="partido-contenido">
+                        <div class="equipo-local">
+                            <div class="escudo">⚪</div>
+                            <h4>UNK ELITE 11-3</h4>
+                        </div>
+                        <div class="marcador">
+                            <span class="goles">4</span>
+                            <span class="separador">-</span>
+                            <span class="goles">1</span>
+                        </div>
+                        <div class="equipo-visitante">
+                            <div class="escudo">🟠</div>
+                            <h4>FC ARSENAL 902</h4>
+                        </div>
+                    </div>
+                    <div class="partido-footer">
+                        <p class="fecha">📅 09 de Marzo, 2026</p>
+                        <p class="lugar">📍 Cancha Principal</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="estadisticas">
+        <div class="container">
+            <h2 class="section-title">Estadísticas del Torneo</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Partidos Jugados</h3>
+                    <p class="stat-numero">32</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Goles Anotados</h3>
+                    <p class="stat-numero">96</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Equipos Participantes</h3>
+                    <p class="stat-numero">11</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Jugadores Registrados</h3>
+                    <p class="stat-numero">210</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Fútbol Escolar</h3>
+                    <p>Plataforma confiable para gestionar partidos y torneos de fútbol escolar.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="galeria.html">Partidos</a></li>
+                        <li><a href="login.html">Iniciar Sesión</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li>📧 info@futbolescolar.com</li>
+                        <li>📞 +57 (1) 234-5678</li>
+                        <li>📍 Bogotá, Colombia</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">▶️</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Fútbol Escolar. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../app/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+/* ===================================
+   FUTBOL ESCOLAR - Dashboard UI
+   CSS modularizado
+   =================================== */
+
+@import url('./00-imports.css');
+@import url('./01-vars-base.css');
+@import url('./02-navbar.css');
+@import url('./03-buttons.css');
+@import url('./04-cards.css');
+@import url('./05-hero-banners.css');
+@import url('./06-galeria-partidos.css');
+@import url('./07-auth-forms.css');
+@import url('./08-footer.css');
+@import url('./09-responsive-utils.css');
+
+

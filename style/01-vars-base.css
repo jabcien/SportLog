@@ -1,0 +1,84 @@
+/* ===================================
+   Variables y base
+   =================================== */
+
+:root {
+  /* Paleta (NO cambiar) */
+  --azul-oscuro: #0f1e3d;
+  --azul-medio: #1e40af;
+  --amarillo: #fbbf24;
+  --blanco: #ffffff;
+  --gris-claro: #f3f4f6;
+
+  --gris-medio: #d1d5db;
+  --gris-oscuro: #374151;
+  --gris-muy-oscuro: #111827;
+
+  --color-exito: #10b981;
+  --color-advertencia: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+
+  /* Tipos */
+  --fuente-titulos: 'Poppins', sans-serif;
+  --fuente-general: 'Roboto', sans-serif;
+
+  /* Espaciados */
+  --espaciado-xs: 0.25rem;
+  --espaciado-sm: 0.5rem;
+  --espaciado-md: 1rem;
+  --espaciado-lg: 1.5rem;
+  --espaciado-xl: 2rem;
+  --espaciado-2xl: 3rem;
+  --espaciado-3xl: 4rem;
+
+  /* Radios */
+  --radio-sm: 0.375rem;
+  --radio-md: 0.55rem;
+  --radio-lg: 0.9rem;
+  --radio-xl: 1.15rem;
+  --radio-full: 9999px;
+
+  /* Sombras suaves */
+  --sombra-sm: 0 1px 2px rgba(0,0,0,.06);
+  --sombra-md: 0 8px 24px rgba(17,24,39,.10);
+  --sombra-lg: 0 16px 40px rgba(17,24,39,.16);
+
+  /* Transiciones */
+  --transicion: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--fuente-general);
+  color: var(--gris-muy-oscuro);
+  background: linear-gradient(135deg,#f3f4f6 0%,#ffffff 100%);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===================================
+   Tipografía
+   =================================== */
+h1,h2,h3,h4,h5,h6 {
+  font-family: var(--fuente-titulos);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+h1 { font-size: clamp(2rem, 3.4vw, 3.4rem); }
+h2 { font-size: clamp(1.5rem, 2.4vw, 2.3rem); }
+h3 { font-size: clamp(1.1rem, 1.6vw, 1.6rem); }
+h4 { font-size: 1.05rem; }
+p { line-height: 1.7; color: var(--gris-oscuro); }
+
+a { color: var(--azul-medio); text-decoration: none; transition: var(--transicion); }
+a:hover { color: var(--amarillo); }
+
+/* ===================================
+   Layout
+   =================================== */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 var(--espaciado-md); }
+section { padding: var(--espaciado-3xl) 0; }
+

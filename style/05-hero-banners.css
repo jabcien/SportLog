@@ -1,0 +1,282 @@
+/* ==========================================================================
+   1. HERO / BANNER (REDISEÑADO)
+   ========================================================================== */
+.banner {
+  padding-top: var(--espaciado-3xl);
+  padding-bottom: var(--espaciado-3xl);
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(800px 400px at 15% 10%, rgba(251,191,36,.22), transparent 55%),
+    radial-gradient(700px 380px at 85% 20%, rgba(30,64,175,.30), transparent 55%),
+    linear-gradient(90deg, rgba(15,30,61,.98), rgba(30,64,175,.92));
+  color: white;
+}
+
+.banner::after {
+  content: '';
+  position: absolute;
+  inset: -200px -200px auto -200px;
+  height: 360px;
+  background: radial-gradient(circle at 40% 30%, rgba(251,191,36,.22), transparent 55%);
+  transform: rotate(-10deg);
+  pointer-events: none;
+}
+
+.banner-content { 
+  position: relative; 
+  z-index: 1; 
+}
+
+.banner-title {
+  margin-bottom: 0.75rem;
+  text-shadow: 0 12px 40px rgba(0,0,0,.28);
+}
+
+.banner-subtitle { 
+  max-width: 62ch; 
+  margin-bottom: 1.25rem; 
+  color: rgba(255,255,255,.88); 
+}
+
+.banner-buttons { 
+  display: flex; 
+  gap: 1rem; 
+  flex-wrap: wrap; 
+}
+
+.banner-image {
+  position: absolute;
+  right: 6%;
+  top: 30%;
+  transform: translateY(-20%);
+  opacity: 0.95;
+}
+
+.banner-graphic {
+  width: 160px;
+  height: 160px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(251,191,36,.12);
+  border: 1px solid rgba(251,191,36,.30);
+  box-shadow: 0 18px 50px rgba(0,0,0,.25);
+  font-size: 3.2rem;
+}
+
+/* Banner secundario (galería/nosotros) */
+.banner-secundario {
+  padding: 4rem 0;
+  background:
+    radial-gradient(700px 260px at 15% 20%, rgba(251,191,36,.20), transparent 60%),
+    linear-gradient(90deg, rgba(15,30,61,.98), rgba(30,64,175,.92));
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.banner-overlay {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--espaciado-md);
+}
+
+.banner-overlay h1 { 
+  margin-bottom: 0.5rem; 
+}
+
+.banner-overlay p { 
+  color: rgba(255,255,255,.88); 
+}
+
+
+/* ==========================================================================
+   2. SECCIONES - DASHBOARD CARDS GRIDS (ESTILOS GENERALES)
+   ========================================================================== */
+.presentacion-grid,
+.tarjetas-grid,
+.testimonios-grid,
+.stats-grid,
+.partidos-grid,
+.proyecto-grid,
+.tech-grid,
+.aprendizajes-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.presentacion-grid { grid-template-columns: repeat(4, 1fr); }
+.tarjetas-grid     { grid-template-columns: repeat(6, 1fr); }
+.testimonios-grid  { grid-template-columns: repeat(3, 1fr); }
+.stats-grid        { grid-template-columns: repeat(4, 1fr); }
+.partidos-grid     { grid-template-columns: repeat(4, 1fr); }
+.proyecto-grid     { grid-template-columns: repeat(4, 1fr); }
+.tech-grid         { grid-template-columns: repeat(4, 1fr); }
+.aprendizajes-grid { grid-template-columns: repeat(6, 1fr); }
+
+.section-title {
+  text-align: center;
+  margin-bottom: var(--espaciado-md);
+  color: var(--azul-oscuro);
+}
+
+.section-subtitle { 
+  text-align: center; 
+  margin-bottom: var(--espaciado-2xl); 
+  font-weight: 600; 
+}
+
+
+/* ==========================================================================
+   3. SECCIÓN INDEPENDIENTE: EQUIPO DE TRABAJO (PREMIUM)
+   ========================================================================== */
+.equipo-trabajo {
+  padding: 4.5rem 0;
+  background-color: #f8fafc; 
+}
+
+.equipo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem; 
+  align-items: stretch; /* Mantiene todas las tarjetas con la misma altura exacta */
+  margin-top: 3rem;
+}
+
+/* Tarjeta Individual del Miembro */
+.miembro-card {
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  border-radius: 20px;
+  padding: 2.5rem 1.75rem 2rem;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.02), 0 10px 30px rgba(30, 64, 175, 0.03);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.3s ease;
+}
+
+.miembro-card:hover {
+  transform: translateY(-8px); 
+  border-color: rgba(30, 64, 175, 0.15);
+  box-shadow: 0 15px 35px rgba(30, 64, 175, 0.08);
+}
+
+/* Avatar circular del Profe/Estudiante */
+.miembro-avatar {
+  width: 96px;
+  height: 96px;
+  background: linear-gradient(135deg, rgba(30, 64, 175, 0.05) 0%, rgba(59, 130, 246, 0.08) 100%);
+  border: 2px solid rgba(30, 64, 175, 0.08);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  margin-bottom: 1.25rem;
+  transition: transform 0.3s ease;
+}
+
+.miembro-card:hover .miembro-avatar {
+  transform: scale(1.08) rotate(5deg); 
+}
+
+/* Nombres */
+.miembro-card h3 {
+  font-size: 1.25rem;
+  color: var(--azul-oscuro, #0f172a);
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.25px;
+}
+
+/* Cargo transformado en un Badge/Píldora */
+.miembro-card .cargo {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--azul-medio, #1e40af);
+  text-transform: uppercase;
+  letter-spacing: 0.75px;
+  background: rgba(30, 64, 175, 0.05);
+  padding: 0.4rem 1rem;
+  border-radius: 9999px; 
+  margin-bottom: 1.5rem;
+  display: inline-block;
+}
+
+/* Descripción biográfica */
+.miembro-card .descripcion {
+  font-size: 0.9rem;
+  color: #475569; 
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+/* Ficha de Habilidades alineada perfectamente abajo */
+.miembro-card .habilidades {
+  margin-top: auto; /* Empuja el contenedor al fondo de la card */
+  font-size: 0.85rem;
+  color: #64748b;
+  line-height: 1.5;
+  padding-top: 1.25rem;
+  border-top: 1px dashed rgba(15, 23, 42, 0.08); 
+  width: 100%;
+  text-align: left; 
+}
+
+.miembro-card .habilidades strong {
+  color: var(--azul-oscuro, #0f172a);
+  display: block;
+  margin-bottom: 0.35rem;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.5px;
+}
+
+
+/* ==========================================================================
+   4. MEDIA QUERIES (RESPONSIVE DESIGN ADAPTATIVO)
+   ========================================================================== */
+
+/* --- TABLETS Y PANTALLAS MEDIANAS --- */
+@media (max-width: 1100px) {
+  .presentacion-grid { grid-template-columns: repeat(2, 1fr); }
+  .tarjetas-grid     { grid-template-columns: repeat(3, 1fr); }
+  .testimonios-grid  { grid-template-columns: repeat(1, 1fr); }
+  .stats-grid        { grid-template-columns: repeat(2, 1fr); }
+  .partidos-grid     { grid-template-columns: repeat(2, 1fr); }
+  .proyecto-grid     { grid-template-columns: repeat(2, 1fr); }
+  .tech-grid         { grid-template-columns: repeat(2, 1fr); }
+  .aprendizajes-grid { grid-template-columns: repeat(2, 1fr); }
+  
+  /* El equipo ahora pasa ordenadamente a 2 columnas equilibradas */
+  .equipo-grid { 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 1.5rem; 
+  } 
+}
+
+/* --- DISPOSITIVOS MÓVILES --- */
+@media (max-width: 600px) {
+  .tarjetas-grid     { grid-template-columns: 1fr; }
+  .partidos-grid     { grid-template-columns: 1fr; }
+  .stats-grid        { grid-template-columns: 1fr 1fr; }
+  .proyecto-grid     { grid-template-columns: 1fr; }
+  .tech-grid         { grid-template-columns: 1fr; }
+  .aprendizajes-grid { grid-template-columns: 1fr; }
+
+  /* El equipo baja a 1 sola columna de lectura cómoda sin estirarse al infinito */
+  .equipo-grid { 
+    grid-template-columns: 1fr; 
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .banner-image { 
+    display: none; 
+  }
+}
